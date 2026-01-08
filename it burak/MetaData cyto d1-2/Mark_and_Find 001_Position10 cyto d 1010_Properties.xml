@@ -1,0 +1,227 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="Mark_and_Find 001_Position10 cyto d 1010_Properties_WFIP_HWS3.xsl"?>
+<Data>
+  <Image TextDescription="">
+    <Attachment Name="PreviewMarker" Application="LAS AF" IsPreviewImage="0" />
+    <Attachment Name="Coordinate" Application="LAS AF">
+      <Coordinate Name="ChamberU" Value="0" />
+      <Coordinate Name="ChamberV" Value="0" />
+      <Coordinate Name="FieldX" Value="9" />
+    </Attachment>
+    <ImageDescription>
+      <Name>Position10 cyto d 1010</Name>
+      <Size>140,43 MB</Size>
+      <UniqueID>a544e4b5-33c5-11ef-b571-ecb1d73e5427</UniqueID>
+      <Channels>
+        <ChannelDescription DataType="0" ChannelTag="0" Resolution="8" NameOfMeasuredQuantity="" Min="0.000000e+000" Max="2.550000e+002" Unit="" LUTName="Gray" IsLUTInverted="0" BytesInc="0" BitInc="0" OpticalResolutionXY="1.118 µm" OpticalResolutionZ="6.111 µm">
+        </ChannelDescription>
+      </Channels>
+      <Dimensions>
+        <DimensionDescription DimID="X" NumberOfElements="1392" Origin="0" Length="1,281.71" Unit="µm" BitInc="0" BytesInc="1" UnitOrigin="µm" EndPosition="1,281.71" UnitEndPosition="µm" LogicalUnit="pixels" Voxel="0.921">
+        </DimensionDescription>
+        <DimensionDescription DimID="Y" NumberOfElements="1040" Origin="0" Length="957.36" Unit="µm" BitInc="0" BytesInc="1392" UnitOrigin="µm" EndPosition="957.36" UnitEndPosition="µm" LogicalUnit="pixels" Voxel="0.921">
+        </DimensionDescription>
+        <DimensionDescription DimID="T" NumberOfElements="97" Origin="0 s" Length="16h00m0,310 s" Unit="" BitInc="0" BytesInc="1447680" UnitOrigin="" EndPosition="16h00m0,310 s" UnitEndPosition="" LogicalUnit="repeats" Voxel="10m0,003 s">
+        </DimensionDescription>
+      </Dimensions>
+      <FileLocation>I:\mehmet\sh-sy5y.lif</FileLocation>
+      <StartTime>2024-06-26 16:09:56.275</StartTime>
+      <EndTime>2024-06-27 08:09:56.585</EndTime>
+      <FrameCount>97 (1 channels, 97 frames)</FrameCount>
+      <NumberOfChannels>1</NumberOfChannels>
+      <FluoDescription>
+        <FluoDescriptionRecord Identifier="Channel 0" Name="New 1" Contrast="TL-IMC" Excitation="" Emission="0" Cube="ANT" Intensity="16" />
+      </FluoDescription>
+    </ImageDescription>
+    <TimeStampList NumberOfTimeStamps="97" FirstTimeStampDate="2024-06-26" FirstTimeStampTime="16:09:56" FirstTimeStampMiliSeconds="275">1dac7d285cd8830 1dac7d3eb9e2dd0 1dac7d551481190 1dac7d6b6ed6170 1dac7d81c7c1c10 1dac7d982258aa0 1dac7dae7d27ba0 1dac7dc4d731090 1dac7ddb30610f0 1dac7df18a609a0 1dac7e07e5396e0 1dac7e1e3d5ce60 1dac7e349781100 1dac7e4af2465c0 1dac7e614d4d930 1dac7e77a6604d0 1dac7e8e01566d0 1dac7ea45bf4a90 1dac7ebab46d940 1dac7ed10e439e0 1dac7ee76939be0 1dac7efdc2b0910 1dac7f141cfbcb0 1dac7f2a76ef210 1dac7f40d1ec940 1dac7f5729df380 1dac7f6d8612ba0 1dac7f83df95c20 1dac7f9a397f540 1dac7fb092c7c40 1dac7fc6ef69230 1dac7fdd46c94b0 1dac7ff3a038cb0 1dac8009fbb5320 1dac802055ef550 1dac8036b0074a0 1dac804d0aa3150 1dac8063657e5a0 1dac8079bcbc540 1dac8090174e5b0 1dac80a671ad1d0 1dac80bccc21d80 1dac80d32630090 1dac80e98059150 1dac80ffdb5ddb0 1dac81163338150 1dac812c8d88310 1dac8142e837840 1dac81594243440 1dac816f9c69df0 1dac8185f5b4c00 1dac819c527fa00 1dac81b2a9d3930 1dac81c903bab40 1dac81df5e986a0 1dac81f5b9936c0 1dac820c12a6260 1dac82226d97640 1dac8238c872a90 1dac824f1fba670 1dac826579efa80 1dac827bd520600 1dac82922fe81d0 1dac82a888d6380 1dac82bee34af30 1dac82d53f29020 1dac82eb95e3260 1dac8301f0493b0 1dac83184ba8560 1dac832ea61f820 1dac8344ff43530 1dac835b594ca20 1dac8371b5ae870 1dac83880ccf350 1dac839e6683110 1dac83b4c1a0410 1dac83cb1ba71f0 1dac83e175d77e0 1dac83f7cfa3c40 1dac840e2a97730 1dac84248348850 1dac843adc89a20 1dac845138b5d10 1dac846791c88b0 1dac847debea440 1dac849445ec400 1dac84aaa094400 1dac84c0f89f4e0 1dac84d75419440 1dac84edadc0eb0 1dac8504080c250 1dac851a62304f0 1dac8530bc21340 1dac854716fc790 1dac855d6fad8b0 1dac8573c9b94b0 1dac858a2435590 <TimeStamp RelativeTime="0,000" Date="2024-06-26" Time="16:09:56" MiliSeconds="275" /><TimeStamp RelativeTime="600,314" Date="2024-06-26" Time="16:19:56" MiliSeconds="589" /><TimeStamp RelativeTime="1200,374" Date="2024-06-26" Time="16:29:56" MiliSeconds="649" /><TimeStamp RelativeTime="1800,404" Date="2024-06-26" Time="16:39:56" MiliSeconds="679" /><TimeStamp RelativeTime="2400,286" Date="2024-06-26" Time="16:49:56" MiliSeconds="561" /><TimeStamp RelativeTime="3000,343" Date="2024-06-26" Time="16:59:56" MiliSeconds="618" /><TimeStamp RelativeTime="3600,423" Date="2024-06-26" Time="17:09:56" MiliSeconds="698" /><TimeStamp RelativeTime="4200,422" Date="2024-06-26" Time="17:19:56" MiliSeconds="697" /><TimeStamp RelativeTime="4800,332" Date="2024-06-26" Time="17:29:56" MiliSeconds="607" /><TimeStamp RelativeTime="5400,327" Date="2024-06-26" Time="17:39:56" MiliSeconds="602" /><TimeStamp RelativeTime="6000,411" Date="2024-06-26" Time="17:49:56" MiliSeconds="686" /><TimeStamp RelativeTime="6600,211" Date="2024-06-26" Time="17:59:56" MiliSeconds="486" /><TimeStamp RelativeTime="7200,221" Date="2024-06-26" Time="18:09:56" MiliSeconds="496" /><TimeStamp RelativeTime="7800,297" Date="2024-06-26" Time="18:19:56" MiliSeconds="572" /><TimeStamp RelativeTime="8400,400" Date="2024-06-26" Time="18:29:56" MiliSeconds="675" /><TimeStamp RelativeTime="9000,298" Date="2024-06-26" Time="18:39:56" MiliSeconds="573" /><TimeStamp RelativeTime="9600,394" Date="2024-06-26" Time="18:49:56" MiliSeconds="669" /><TimeStamp RelativeTime="10200,454" Date="2024-06-26" Time="18:59:56" MiliSeconds="729" /><TimeStamp RelativeTime="10800,289" Date="2024-06-26" Time="19:09:56" MiliSeconds="564" /><TimeStamp RelativeTime="11400,267" Date="2024-06-26" Time="19:19:56" MiliSeconds="542" /><TimeStamp RelativeTime="12000,363" Date="2024-06-26" Time="19:29:56" MiliSeconds="638" /><TimeStamp RelativeTime="12600,302" Date="2024-06-26" Time="19:39:56" MiliSeconds="577" /><TimeStamp RelativeTime="13200,328" Date="2024-06-26" Time="19:49:56" MiliSeconds="603" /><TimeStamp RelativeTime="13800,318" Date="2024-06-26" Time="19:59:56" MiliSeconds="593" /><TimeStamp RelativeTime="14400,417" Date="2024-06-26" Time="20:09:56" MiliSeconds="692" /><TimeStamp RelativeTime="15000,197" Date="2024-06-26" Time="20:19:56" MiliSeconds="472" /><TimeStamp RelativeTime="15600,423" Date="2024-06-26" Time="20:29:56" MiliSeconds="698" /><TimeStamp RelativeTime="16200,367" Date="2024-06-26" Time="20:39:56" MiliSeconds="642" /><TimeStamp RelativeTime="16800,353" Date="2024-06-26" Time="20:49:56" MiliSeconds="628" /><TimeStamp RelativeTime="17400,273" Date="2024-06-26" Time="20:59:56" MiliSeconds="548" /><TimeStamp RelativeTime="18000,544" Date="2024-06-26" Time="21:09:56" MiliSeconds="819" /><TimeStamp RelativeTime="18600,264" Date="2024-06-26" Time="21:19:56" MiliSeconds="539" /><TimeStamp RelativeTime="19200,200" Date="2024-06-26" Time="21:29:56" MiliSeconds="475" /><TimeStamp RelativeTime="19800,351" Date="2024-06-26" Time="21:39:56" MiliSeconds="626" /><TimeStamp RelativeTime="20400,370" Date="2024-06-26" Time="21:49:56" MiliSeconds="645" /><TimeStamp RelativeTime="21000,375" Date="2024-06-26" Time="21:59:56" MiliSeconds="650" /><TimeStamp RelativeTime="21600,434" Date="2024-06-26" Time="22:09:56" MiliSeconds="709" /><TimeStamp RelativeTime="22200,519" Date="2024-06-26" Time="22:19:56" MiliSeconds="794" /><TimeStamp RelativeTime="22800,225" Date="2024-06-26" Time="22:29:56" MiliSeconds="500" /><TimeStamp RelativeTime="23400,280" Date="2024-06-26" Time="22:39:56" MiliSeconds="555" /><TimeStamp RelativeTime="24000,314" Date="2024-06-26" Time="22:49:56" MiliSeconds="589" /><TimeStamp RelativeTime="24600,357" Date="2024-06-26" Time="22:59:56" MiliSeconds="632" /><TimeStamp RelativeTime="25200,358" Date="2024-06-26" Time="23:09:56" MiliSeconds="633" /><TimeStamp RelativeTime="25800,370" Date="2024-06-26" Time="23:19:56" MiliSeconds="645" /><TimeStamp RelativeTime="26400,472" Date="2024-06-26" Time="23:29:56" MiliSeconds="747" /><TimeStamp RelativeTime="27000,242" Date="2024-06-26" Time="23:39:56" MiliSeconds="517" /><TimeStamp RelativeTime="27600,270" Date="2024-06-26" Time="23:49:56" MiliSeconds="545" /><TimeStamp RelativeTime="28200,337" Date="2024-06-26" Time="23:59:56" MiliSeconds="612" /><TimeStamp RelativeTime="28800,337" Date="2024-06-27" Time="00:09:56" MiliSeconds="612" /><TimeStamp RelativeTime="29400,348" Date="2024-06-27" Time="00:19:56" MiliSeconds="623" /><TimeStamp RelativeTime="30000,269" Date="2024-06-27" Time="00:29:56" MiliSeconds="544" /><TimeStamp RelativeTime="30600,557" Date="2024-06-27" Time="00:39:56" MiliSeconds="832" /><TimeStamp RelativeTime="31200,272" Date="2024-06-27" Time="00:49:56" MiliSeconds="547" /><TimeStamp RelativeTime="31800,257" Date="2024-06-27" Time="00:59:56" MiliSeconds="532" /><TimeStamp RelativeTime="32400,343" Date="2024-06-27" Time="01:09:56" MiliSeconds="618" /><TimeStamp RelativeTime="33000,441" Date="2024-06-27" Time="01:19:56" MiliSeconds="716" /><TimeStamp RelativeTime="33600,339" Date="2024-06-27" Time="01:29:56" MiliSeconds="614" /><TimeStamp RelativeTime="34200,433" Date="2024-06-27" Time="01:39:56" MiliSeconds="708" /><TimeStamp RelativeTime="34800,518" Date="2024-06-27" Time="01:49:56" MiliSeconds="793" /><TimeStamp RelativeTime="35400,228" Date="2024-06-27" Time="01:59:56" MiliSeconds="503" /><TimeStamp RelativeTime="36000,245" Date="2024-06-27" Time="02:09:56" MiliSeconds="520" /><TimeStamp RelativeTime="36600,365" Date="2024-06-27" Time="02:19:56" MiliSeconds="640" /><TimeStamp RelativeTime="37200,442" Date="2024-06-27" Time="02:29:56" MiliSeconds="717" /><TimeStamp RelativeTime="37800,325" Date="2024-06-27" Time="02:39:56" MiliSeconds="600" /><TimeStamp RelativeTime="38400,368" Date="2024-06-27" Time="02:49:56" MiliSeconds="643" /><TimeStamp RelativeTime="39000,559" Date="2024-06-27" Time="02:59:56" MiliSeconds="834" /><TimeStamp RelativeTime="39600,211" Date="2024-06-27" Time="03:09:56" MiliSeconds="486" /><TimeStamp RelativeTime="40200,248" Date="2024-06-27" Time="03:19:56" MiliSeconds="523" /><TimeStamp RelativeTime="40800,387" Date="2024-06-27" Time="03:29:56" MiliSeconds="662" /><TimeStamp RelativeTime="41400,431" Date="2024-06-27" Time="03:39:56" MiliSeconds="706" /><TimeStamp RelativeTime="42000,336" Date="2024-06-27" Time="03:49:56" MiliSeconds="611" /><TimeStamp RelativeTime="42600,335" Date="2024-06-27" Time="03:59:56" MiliSeconds="610" /><TimeStamp RelativeTime="43200,580" Date="2024-06-27" Time="04:09:56" MiliSeconds="855" /><TimeStamp RelativeTime="43800,274" Date="2024-06-27" Time="04:19:56" MiliSeconds="549" /><TimeStamp RelativeTime="44400,238" Date="2024-06-27" Time="04:29:56" MiliSeconds="513" /><TimeStamp RelativeTime="45000,350" Date="2024-06-27" Time="04:39:56" MiliSeconds="625" /><TimeStamp RelativeTime="45600,348" Date="2024-06-27" Time="04:49:56" MiliSeconds="623" /><TimeStamp RelativeTime="46200,363" Date="2024-06-27" Time="04:59:56" MiliSeconds="638" /><TimeStamp RelativeTime="46800,337" Date="2024-06-27" Time="05:09:56" MiliSeconds="612" /><TimeStamp RelativeTime="47400,432" Date="2024-06-27" Time="05:19:56" MiliSeconds="707" /><TimeStamp RelativeTime="48000,290" Date="2024-06-27" Time="05:29:56" MiliSeconds="565" /><TimeStamp RelativeTime="48600,207" Date="2024-06-27" Time="05:39:56" MiliSeconds="482" /><TimeStamp RelativeTime="49200,430" Date="2024-06-27" Time="05:49:56" MiliSeconds="705" /><TimeStamp RelativeTime="49800,328" Date="2024-06-27" Time="05:59:56" MiliSeconds="603" /><TimeStamp RelativeTime="50400,337" Date="2024-06-27" Time="06:09:56" MiliSeconds="612" /><TimeStamp RelativeTime="51000,333" Date="2024-06-27" Time="06:19:56" MiliSeconds="608" /><TimeStamp RelativeTime="51600,397" Date="2024-06-27" Time="06:29:56" MiliSeconds="672" /><TimeStamp RelativeTime="52200,187" Date="2024-06-27" Time="06:39:56" MiliSeconds="462" /><TimeStamp RelativeTime="52800,337" Date="2024-06-27" Time="06:49:56" MiliSeconds="612" /><TimeStamp RelativeTime="53400,296" Date="2024-06-27" Time="06:59:56" MiliSeconds="571" /><TimeStamp RelativeTime="54000,322" Date="2024-06-27" Time="07:09:56" MiliSeconds="597" /><TimeStamp RelativeTime="54600,332" Date="2024-06-27" Time="07:19:56" MiliSeconds="607" /><TimeStamp RelativeTime="55200,321" Date="2024-06-27" Time="07:29:56" MiliSeconds="596" /><TimeStamp RelativeTime="55800,406" Date="2024-06-27" Time="07:39:56" MiliSeconds="681" /><TimeStamp RelativeTime="56400,264" Date="2024-06-27" Time="07:49:56" MiliSeconds="539" /><TimeStamp RelativeTime="57000,264" Date="2024-06-27" Time="07:59:56" MiliSeconds="539" /><TimeStamp RelativeTime="57600,310" Date="2024-06-27" Time="08:09:56" MiliSeconds="585" /></TimeStampList>
+    <Attachment Name="ChannelAttachment" Application="LAS AF" />
+    <Attachment Name="ViewerScaling" Application="LAS AF">
+      <ChannelScalingInfo BackgroundLutName="" WhiteValue="1" BlackValue="0" GammaValue="1" Automatic="0" />
+    </Attachment>
+    <Attachment Name="ImageXMLDocument" Application="LAS AF">
+      <RootNode />
+    </Attachment>
+    <Attachment Name="HardwareSetting" Application="LAS AF" Software="LAS X 3.4.2.18368" HardwareServerVersion="Build 18368" SystemType="10" SystemTypeName="AF 6000LX" DataSourceType="1" DataSourceTypeName="Camera">
+      <ATLCameraSettingDefinition VersionNumber="5" SpimMirrorMode="1" MirrorX="0" MirrorY="1" TheoCamSensorPixelSizeX="0.00000645" TheoCamSensorPixelSizeY="0.00000645" Gamma="0.9807789" Brightness="38" WhiteValue="255" BlackValue="0" GainValue="1.4" GainStringValue="0" IsGainUsedAsStringList="0" CanDoEMGain="0" CanDoColorSat="0" EMGainValue="1" OffsetValue="0" ColorSat="1" AutoBright="0" AutoExposure="0" AutoContrastGamma="0" BinningText="Bin1x1 (1392x1040)" LiveBinningText="Bin1x1 (1392x1040)" ScanMode="xyt" ZUseMode="2" ZUseModeName="z-wide" ZPosition="3,313.36 µm" IsSuperZ="0" Begin="0" End="0" Sections="1" CycleCount="97" CycleTime="600" UseMaxIterationsForT="0" CompleteTime="57600.1394173596" IsTimeMinimizeEnabled="0" LastTCalcMode="3" ValidBeginStack="0" ValidEndStack="0" StackCalculationMode="2" StackCalculationModeName="System optimized step size" ZStackDirectionMode="1" ZStackDirectionModeName="Unidirectional" IsLinkedShadingEnabled="0" StageUseMode="1" StagePosX="52.86 mm" StagePosY="30.52 mm" StageRangeX="0.1270018881" StageRangeY="0.08300777" StageOrderNumber="11522100" FlipX="0" FlipY="0" SwapXY="0" Magnification="10" CanDoTotalVideoMag="1" TotalVideoMag="7" AutofocusChannel="1" IsAutofocusOnStart="0" AutofocusRedoEveryNTimePoints="0" ObjectiveName="HC PL FLUOTAR    10x/0.30 DRY " ObjectiveNumber="11506507" ObjectivePos="0" MicroscopeModel="DMI6000B" IsInverseMicroscopeModel="1" ShutterMode="1" ShutterModeSoftware="1" CanDoIndustryShuttering="0" Immersion="DRY" NumericalAperture="0.3" RefractionIndex="1" TubeOpticName="1" TubeOpticPos="0" TubeOpticPortMagPos="0" CanDoChangeSpeedAndPort="1" SpeedandPortIndex="1" SpeedandPort="20 MHz" CanDoColorCapture="0" CanDoMicroScanning="0" CanDoDualLightMode="0" CanDoLiveBinning="1" IsLiveBinningActive="0" CanDoControlCooler="0" CanDoControlTemperature="0" CanDoFanControl="0" CanDoHotSpotCorrection="1" ThresholdHotspot="50" ExposureStartTimeHotspot="500.378 ms" CanDoBrightnessCorrection="1" IsBrightnessCorrectionActive="0" SCMOSReadoutMode="0" CanDoEnhancedAcquisitionMode="0" CurrentLightSheetFilterPosition="0" BinningValuePrecise="1" BinningXValuePrecise="1" BinningYValuePrecise="1" ZStackUseMode="1" NbStepsForEDOF="10" MaxNbStepsForStartUp="20" CalcEDoFfromZStack="0" CalcEDoFfromZStackForStartUp="0" EnhancedAcquisitionHDREnable="0" EnhancedAcquisitionHDRAutomatic="1" EnhancedAcquisitionHDRContrast="1" EnhancedAcquisitionHDRBrightness="50" IsSequencerAdvancedUseEnabled="0" PortCameraPercentage="100" UserManagementUserName="UserManagementFeatureInactive">
+        <Autofocus-config VersionNumber="1" Precision="2" FocusRange="0.00008" ZUseMode="2" ZUseModeName="z-wide" AFAnalyseType="4" AFAnalyseTypeName="FirstChannelOnly" WorkflowTimelapse="2" WorkflowTimelapseName="AllTime" WorkflowTimelapseIterator="1" WorkflowXY="2" WorkflowXYName="AllPos" WorkflowXYIterator="1" UseFixSliceNumber="0" AFSubsystem="8" AFSubsystemName="HighSpeedAF" AFCOffset="-2" AFCAutonomousOffset="-2" AutoFocusMode="2" AutoFocusModeName="FirstChannelOnly" AutofocusChannel="1" AutofocusChannelName="2000" OptimalStepSize="2.77777777777778E-06" PositionDimension="122" />
+        <AdditionalZPositionList>
+          <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033133606" />
+        </AdditionalZPositionList>
+        <Quantity Value="2.77777777777778E-06" Unit="" />
+        <ZStackUseModeInfo ZStackUseMode="1" StackCalcMode="0" ValidBegin="0" ValidEnd="0" BeginValue="0" EndValue="0" NbSections="1">
+          <Quantity Value="0" Unit="" />
+        </ZStackUseModeInfo>
+        <WideFieldChannelConfigurator MicroscopeFamilyType="1" CameraName="DFC360FX-413603609" CameraType="10" CameraNamePure="DFC 360 FX" CameraColorCaptureMode="0" MaxChannelCount="8" CurrentChannelIndex="0" IsSequencerBoard="1" IsSequencerAdvancedBoard="0" IsTriggerCamera="1" IsAutoZControl="0" IsAutoTimeControl="0" IsAutoFluoControl="0" IsAutoIntensityControl="0" IsAutoExposureTimeControl="0" IsAutoWaveLength="0" eZUseMode="0" eStackFlowMode="2" IsUseSameExposureTime="0" SameExposureTime="0.100751" IsHighSpeedModeActive="0" IsSequencerUseEnabled="1" IsSequencerAdvancedUseEnabled="0" EStageAFCModeForSeqAdv="0" IsSimpleOperation="0" FastFilterWheel1="100" FastFilterWheel2="-1" FastFilterWheel3="300" FastFilterWheel4="-1" CanDoTIRF="1" TIRFPenetrationDepthMode="1" SameTIRFPenetrationDepthIndex="0" SameTIRFApertureValue="0" TIRFManualMode="0" IsTIRFFastIlluminationSwitchingActive="0" InTrigger="-1" OutTrigger="-1" InTriggerMode="-1" OutTriggerMode="-1" m_sInTrigger="-1" m_sInTriggerMode="-1" m_sInTriggerShowInGraph="1" m_sInTriggerRecordInEventlist="1" m_sInTriggerDescription="" m_sOutTrigger="-1" m_sOutTriggerMode="-1" m_sOutTriggerShowInGraph="1" m_sOutTriggerRecordInEventlist="1" m_sOutTriggerDescription="" m_sOutTriggerOnStart="-1" m_sOutTriggerOnStartMode="-1" m_sOutTriggerOnStartShowInGraph="1" m_sOutTriggerOnStartRecordInEventlist="1" m_sOutTriggerOnStartDescription="" m_sOutTriggerOnEnd="-1" m_sOutTriggerOnEndMode="-1" m_sOutTriggerOnEndShowInGraph="1" m_sOutTriggerOnEndRecordInEventlist="1" m_sOutTriggerOnEndDescription="" WFCCCameranRoiLeftHightX="0" WFCCCameranRoiLeftHightY="0" WFCCCameranRoiRightButtomX="1392" WFCCCameranRoiRightButtomY="1040" WFCCCameranRoiIsUsed="0" ILLEDCanDoChangeWavelength="0" ILLEDCanDoCombineWavelengths="1" ILLEDMaxWavelengths="0" ILLEDCanDoCombiLightSource="0" ILLEDUIMode="1" ILLEDCodedSliderPos="3" AutoFocusHSActive="0" ExtensionMode="0" GISTAutoExpoControlConfig_IsEnabled="0" GISTAutoExpoControlConfig_MaxRegulatorValue="150" GISTAutoExpoControlConfig_MinRegulatorValue="1" GISTAutoExpoControlConfig_OverexposuredPixelsThreshold="5" CanDoOnlineShadingCorrection="1" OnlineShadingCorrectionDefinitionState="0" OnlineShadingCorrectionActivationState="0" OnlineShadingCorrectionNotificationsEnabled="0" CanDoDIC="1" CanDoCondenser="1" OnlineShadingCorrection="0" ObjectiveArtNo="11506507" ObjectiveName="HC PL FLUOTAR 10 x" bIsDiaphragmStoreModeEnabled="1" m_sFieldDiaphragmILSettings="[FLUO;12][IL-BF;5]" FieldDiaphragmILSettingsToDisplay="[FLUO;6&lt;font size='1'&gt;&amp;#9711;&lt;/font&gt;][IL-BF;5]" m_sFieldDiaphragmTLSettings="[TL-BF;34][TL-DF;32]" m_sApertureDiaphragmILSettings="[FLUO;1]" m_sApertureDiaphragmTLSettings="[TL-BF;5]" bIsDICStoreModeEnabled="0" IsSimAcqActive="0" CanDoStageRotation="0" StageRotationAngle="0" CanDoColumnTilt="0" ColumnTiltAngle="0">
+          <WideFieldChannelInfo Channel="2000" Active="1" FluoCubePos="4" Intensity="16" IntensityMode="100" ExposureTime="37.417 ms" ContrastingMethodName="TL-IMC" ContrastingMethod="105" Gain="1.4" GainString="0" StringGainName="" EMGain="1" SpinDiskFilterSetPosition="0" SpinDiskUse="0" FluoChromeName="" UserDefName="New 1" FluoCubeName="ANT" EmissionWavelength="0" DyeName="" LUT="Gray" BackgroundLUT="" BlackValue="0" WhiteValue="1" GammaValue="1" SpinDiskFilterSetName="unknown" ColorGainValueR="0" ColorGainValueG="0" ColorGainValueB="0" WhiteBalanceBaseValueR="0" WhiteBalanceBaseValueG="0" WhiteBalanceBaseValueB="0" ColorWheelValueR="0" ColorWheelValueG="0" ColorWheelValueB="0" FFW_Excitation1Position="4" FFW_Excitation2Position="0" FFW_Emission1Position="4" FFW_Emission2Position="0" FFW_Excitation1FilterName="100%" FFW_Excitation2FilterName="" FFW_Emission1FilterName="100%" FFW_Emission2FilterName="" TL_Light-Intensity="16" IL_Light-Intensity="5" XMAN_Light-Intensity="-9999" IFW_Light-Intensity="-1" TL_Shutter="1" IL_Shutter="0" FieldDiaphragmValue="-1" ApertureDiaphragmValue="-1" OnlineShadingCorrectionReferenceID="-1" OnlineShadingCorrectionReferenceParentID="-1" FilteredOnlineShadingCorrectionReferenceID="-1" OnlineShadingCorrectionDefinitionState="-1" OnlineShadingCorrectionReferenceImageName="" TIRF_WaveLength="0" TIRF_Azimuth="0" TIRF_PenetrationDepthIndex="0" TIRF_Aperture="0" TIRF_PenetrationDepthFromAperture="0" TIRF_PenetrationDepth="0" TIRF_FastIlluminationSwitchingMode="2" TIRF_LaserIntensity="0" ILLEDMaxUsedChannels="0" ILLEDIsValid="0" TIRFFastIlluminationSwitchingMode="2" AFCApplicable="0" GIST_BackpumpingIntensity="0" GIST_BackpumpingEnabled="0" DICPos="3" DICLensName="-" CondenserPos="6" CondenserLensName="BF" ObliqueMode="0" ObliqueValue="-1" />
+          <AdvancedCameraFeatures Advanced_Camera_Features_Activated="0" />
+        </WideFieldChannelConfigurator>
+        <CameraFormat xDim="1392" yDim="1040" Resolution="8" IsGray="1" Binning="1" LiveBinning="1" ColorCaptureMode="0" SimAcqMode="1" />
+        <XYStageConfiguratorSettings>
+          <StitchingSettings IsAutoStitching="1" OverlapXmanual="1.60098214285714E-04" OverlapYmanual="1.19555357142857E-04" OverlapPercentageX="0.174418604651163" OverlapPercentageY="0.230769230769231" />
+          <XYZStagePointDefinitionList StageOrderNumber="11522100">
+            <XYZStagePointDefinition StageXPos="0.03433426464741" StageYPos="0.01080264095342" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position1 cnt" PositionID="1" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033125284" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.03532502585889" StageYPos="0.01326760551167" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position2 cnt" PositionID="2" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033083256" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.0390601362512" StageYPos="0.02744330137871" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position3 tau 15" PositionID="3" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033070716" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.0391861615773" StageYPos="0.03074951550624" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position4 tau 1" PositionID="4" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033151656" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.03963767013519" StageYPos="0.0477437743833" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position5 tau 5" PositionID="5" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033062584" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.04139374345483" StageYPos="0.05184467560395" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position6 tau 5" PositionID="6" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.003315747" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.03986157627055" StageYPos="0.06979339688295" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position7 tau 15" PositionID="7" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033465954" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.03902157670063" StageYPos="0.07287140311951" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position8 tau 15" PositionID="8" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033681528" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.05223074962503" StageYPos="0.02898672832285" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position9 cyto d 1" PositionID="9" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033133606" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.05285637430471" StageYPos="0.03052245507562" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position10 cyto d 1" PositionID="10" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033133606" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.05358070987135" StageYPos="0.0496552968421" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position11 cyto d 0.1" PositionID="11" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033183766" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.0545274623163" StageYPos="0.05203823995797" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position12  cyto d 0.1" PositionID="12" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033139268" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.05207613544638" StageYPos="0.00976190418159" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position13  cyto d 10" PositionID="13" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033106512" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.05337888868562" StageYPos="0.01238820166505" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position14  cyto d 10" PositionID="14" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033106512" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.05254754633783" StageYPos="0.01236174171766" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position15 cnt" PositionID="15" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033203792" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.07174245350222" StageYPos="0.0104734321376" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position16 cnt" PositionID="16" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0032983924" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.07288060233355" StageYPos="0.01184940311279" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position17 cnt " PositionID="17" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0032779864" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.07205976291007" StageYPos="0.02907262671637" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position18 noc 33" PositionID="18" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.003290819" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.07225813194913" StageYPos="0.03090867069819" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position19 noc 33" PositionID="19" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033094276" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.06938613634928" StageYPos="0.04896407161007" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position20 noc 22" PositionID="20" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.003316982" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.07046653130393" StageYPos="0.05403565592748" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position21 noc22" PositionID="21" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033395084" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.07211537323316" StageYPos="0.07043787409204" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position22 noc 10" PositionID="22" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033396946" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.07492202218678" StageYPos="0.07086903598066" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position23 noc 10" PositionID="23" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033405686" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.08974475873816" StageYPos="0.00945936527399" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position24 noc 5" PositionID="24" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033179624" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.08862009134524" StageYPos="0.01088476493481" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position25 noc5" PositionID="25" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033078886" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.08963908496414" StageYPos="0.02848355475235" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position26 noc 1" PositionID="26" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033081318" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.09220806802382" StageYPos="0.03117705923265" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position27 noc 1" PositionID="27" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033081318" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.09094456769417" StageYPos="0.04822278780992" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position28 noc 0.5" PositionID="28" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033081318" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.09214930828828" StageYPos="0.04858300735205" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position32 noc 0.5" PositionID="32" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033248632" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.09287820928227" StageYPos="0.07066425581207" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position33 noc 0.1" PositionID="33" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033495214" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.09691331952098" StageYPos="0.07093867949969" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position34 noc 0.1" PositionID="34" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033565818" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+            <XYZStagePointDefinition StageXPos="0.09691331952098" StageYPos="0.07093867949969" ZMode="2" ZUseModeName="z-wide" ValidStack="0" Sections="1" StepSize="0" PositionIdentifier="Position35" PositionID="35" FileNameBase="" MartixIdentifier="0" TileScanIdentifier="0" AFCOffset="-2">
+              <AdditionalZPositionList>
+                <AdditionalZPosition Valid="1" SuperZMode="1" SuperZModeName="RestrictedRange" ZMode="2" ZUseModeName="z-wide" ZPosition="0.0033565818" />
+              </AdditionalZPositionList>
+            </XYZStagePointDefinition>
+          </XYZStagePointDefinitionList>
+        </XYStageConfiguratorSettings>
+      </ATLCameraSettingDefinition>
+    </Attachment>
+  </Image>
+</Data>
