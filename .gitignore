@@ -34,3 +34,6 @@ env/
 *.avi
 *.mp4
 *.mov
+
+# Ignored directories
+it burak/
